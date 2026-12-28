@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>이진권 자기소개</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --primary: #5B52FF;
+      --primary-soft: #EBEFFF;
+      --primary-deep: #442AD8;
+      --lime: #D2FF95;
+      --ink: #0F172A;
+      --text: #334155;
+      --muted: #64748B;
+      --line: #E2E8F0;
+      --bg: #FAFAFC;
+      --white: #FFFFFF;
+      --shadow: 0 4px 6px -1px hsl(220 30% 10% / .08), 0 2px 4px -2px hsl(220 30% 10% / .08);
+    }
+
+    body {
+      font-family: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 880px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 48px 24px 56px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--primary);
+      background: var(--primary-soft);
+      border-radius: 999px;
+      padding: 6px 14px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 40px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .role {
+      font-size: 16px;
+      color: var(--muted);
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+
+    .contact {
+      font-size: 14px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px 20px;
+    }
+
+    .summary {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      padding: 20px 24px;
+      margin-bottom: 28px;
+      font-size: 16px;
+      color: var(--text);
+    }
+
+    .summary strong {
+      color: var(--ink);
+    }
+
+    .section {
+      margin-bottom: 28px;
+    }
+
+    .section-title {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 2px;
+    }
+
+    .section-en {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 14px;
+    }
+
+    .flow {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .step {
+      flex: 1 1 150px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    .step .stage {
+      display: block;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .step .years {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+
+    .project {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .project .head {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .project .meta {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .project .desc {
+      font-size: 14px;
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    .project .result {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary-deep);
+      margin-top: 8px;
+    }
+
+    .achievement {
+      background: var(--primary-soft);
+      border: 1px solid #C2CBFF;
+      border-radius: 14px;
+      padding: 24px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .achievement::before {
+      content: "";
+      position: absolute;
+      right: -40px;
+      top: -40px;
+      width: 160px;
+      height: 160px;
+      background: var(--lime);
+      border-radius: 50%;
+      opacity: 0.6;
+      pointer-events: none;
+    }
+
+    .achievement .label {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--primary-deep);
+      margin-bottom: 10px;
+    }
+
+    .achievement h2 {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 8px;
+      letter-spacing: -0.01em;
+    }
+
+    .achievement p {
+      font-size: 15px;
+      color: var(--text);
+      line-height: 1.6;
+      position: relative;
+    }
+
+    footer {
+      margin-top: 36px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .blog-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--primary);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 700;
+      padding: 14px 28px;
+      border-radius: 999px;
+      transition: background 0.15s ease;
+    }
+
+    .blog-btn:hover {
+      background: var(--primary-deep);
+    }
+
+    .blog-btn:active {
+      background: var(--primary-deep);
+    }
+
+    .footer-note {
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="eyebrow">Resume · 2026</span>
+      <h1>이진권 <span style="font-size:22px;color:#64748B;font-weight:600;">Jin Kwon Lee</span></h1>
+      <p class="role">Forward Deployed Engineer · AI Agent · 데이터 처리 자동화 · 폐쇄망 AI 인프라</p>
+      <div class="contact">
+        <span>jklee1103@gmail.com</span>
+        <span>010-2839-7369</span>
+        <span>금융 · 공공 · 해외 정부 35년+</span>
+      </div>
+    </header>
+
+    <div class="summary">
+      <strong>한 줄 요약</strong> — 현장 문제를 AI가 풀 수 있는 형태로 정의하고, Agent를 직접 만들어 실제 업무에 붙이는 엔지니어입니다. 데이터·인프라 35년 경험에 최근 AI Agent 설계·구현의 흐름을 더해 FDE 표준 에이전트를 지향합니다.
+    </div>
+
+    <section class="section">
+      <div class="section-title">My Profile — 경력 흐름</div>
+      <div class="section-en">Career Path</div>
+      <div class="flow">
+        <div class="step"><span class="stage">개발자</span><span class="years">1993–2007</span></div>
+        <div class="step"><span class="stage">데이터웨어하우스</span><span class="years">2007–2018</span></div>
+        <div class="step"><span class="stage">데이터 분석</span><span class="years">2007–2018</span></div>
+        <div class="step"><span class="stage">DX 컨설팅</span><span class="years">2018–2024</span></div>
+        <div class="step"><span class="stage">AI Agent</span><span class="years">2025–현재</span></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">Key Milestone — 주요 프로젝트</div>
+      <div class="section-en">Selected Projects</div>
+      <div class="projects">
+        <div class="project">
+          <div class="head">하니스 엔지니어링 기반 PM Agent</div>
+          <div class="meta">오케스트로 사내 과제 · 2026.05–2026.10</div>
+          <div class="desc">PM 업무 규정·스킬·룰·자동 점검으로 18종 문서를 표준화. FastAPI·SQLite 콘솔과 Codex 실행기 연동.</div>
+          <div class="result">2차 과제 S등급 · 생산성 1.71배</div>
+        </div>
+        <div class="project">
+          <div class="head">KOICA 페루 보건부 AI 조기진단 인프라</div>
+          <div class="meta">IT·AI 인프라 컨설팅 · 2025–2026</div>
+          <div class="desc">유방암·폐결핵 AI 진단 플랫폼 도입을 위한 프라이빗 클라우드 인프라 기획·컨설팅 완수.</div>
+        </div>
+        <div class="project">
+          <div class="head">라오스·미얀마 ODA 사업 총괄</div>
+          <div class="meta">ReDI · 2022–2024</div>
+          <div class="desc">디지털 문화자원 ODA 사업 총괄, KOICA 종료평가·국별 포트폴리오 평가 기획.</div>
+          <div class="result">문화체육관광부 장관 표창 (2023)</div>
+        </div>
+        <div class="project">
+          <div class="head">파키스탄 중앙은행 DW 구축</div>
+          <div class="meta">세계은행(WB) · 1993–2007</div>
+          <div class="desc">외환관리 DW 구축 제안·컨설팅, 금융·보험 기간계 솔루션 국내외 컨설팅.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="achievement">
+        <span class="label">Expected Achievement</span>
+        <h2>FDR 표준 에이전트 구축</h2>
+        <p>FDE 프로젝트 수행을 위한 표준 에이전트를 지향합니다. 문제 정의 → 해결 설계 → AI Agent 구현 → 검증·확산 흐름을 재사용 가능한 표준으로 정리해, 팀 어디서든 같은 품질로 PM 업무를 자동화할 수 있게 합니다.</p>
+      </div>
+    </section>
+
+    <footer>
+      <a class="blog-btn" href="https://blog.naver.com/jklee1103" target="_blank" rel="noopener noreferrer">블로그 보기 →</a>
+      <div class="footer-note">jklee1103@gmail.com · 010-2839-7369</div>
+    </footer>
+    <p class="footer-note">오늘 과제 수행 어떻게 할지 정리</p>
+  </div>
+</body>
+</html>
